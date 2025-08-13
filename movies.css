@@ -1,0 +1,136 @@
+body {
+  background: linear-gradient(80deg, #000000 0%, #2e0303 40%, #4a0000 100%);
+  background-size: 150% 150%;
+  /* animation: bg ease-in 12s; */
+}
+@keyframes bg {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 100%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+a {
+  cursor: pointer;
+}
+.header-main {
+  background-color: #eeeeee;
+  width: 101%;
+  height: 55px;
+  position: relative;
+  right: 9px;
+  bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+.header-main-logo {
+  width: fit-content;
+  height: 53px;
+  padding-left: 40px;
+  display: flex;
+}
+.header-main-logo img {
+  height: 47px;
+  align-self: center;
+  position: relative;
+  top: 5px;
+}
+
+.header-main-nav {
+  width: fit-content;
+  height: 60px;
+  overflow: hidden;
+}
+.header-main-na ul {
+  list-style: none;
+  margin-left: 90px;
+}
+
+.header-main-nav ul li {
+  position: relative;
+  bottom: 21px;
+  width: fit-content;
+  display: inline-block;
+  margin-right: 100px;
+  padding-left: 27px;
+}
+
+.header-main-nav ul li a {
+  padding: 0px 13px;
+  font-family: "Archivo Black", sans-serif;
+  display: block;
+  text-decoration: none;
+  position: relative;
+  top: 3px;
+  color: rgb(0, 0, 0);
+  transition: all 0.2s ease;
+}
+.header-main-nav ul li a:hover {
+  color: #2e0303;
+  transform: scale(1.22);
+}
+.header-main-sm {
+  width: 15px;
+  height: 15px;
+  padding-right: 88px;
+  display: flex;
+}
+.header-main-sm-fb img {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center; /* Vertically center content */
+  justify-content: center; /* Horizontally center content */
+  background: no-repeat;
+  position: relative;
+  top: 12px;
+  right: 27px;
+  transition: all 0.2s ease;
+}
+.header-main-sm-ig img {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center; /* Vertically center content */
+  justify-content: center; /* Horizontally center content */
+  background: no-repeat;
+  position: relative;
+  top: 10px;
+  right: 20px;
+  transition: all 0.2s ease;
+}
+.header-main-sm-tw img {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center; /* Vertically center content */
+  justify-content: center; /* Horizontally center content */
+  background: no-repeat;
+  position: relative;
+  top: 10px;
+  right: 138px;
+  transition: all 0.2s ease;
+}
+
+.header-main-sm-fb img:hover {
+  content: url(./facebook_\ color\ 11378948.png);
+  transform: scale(1.2);
+}
+.header-main-sm-ig img:hover {
+  content: url(./instagram_\ color\ 4494489.png);
+  transform: scale(1.2);
+}
+.header-main-sm-tw img:hover {
+  content: url(./tw_\ color\ 3670144.png);
+  transform: scale(1.2);
+}
+
+.archivo-black-regular {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
